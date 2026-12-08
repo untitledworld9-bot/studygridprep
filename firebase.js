@@ -35,7 +35,7 @@ import {
 // ── Singleton init ──────────────────────────────────────────────────
 const _cfg = {
   apiKey:            "AIzaSyB_13GJOiLQwxsirfJ7T_4WinaxVmSp7fs",
-  authDomain:        "untitled-world-2e645.firebaseapp.com",
+  authDomain:        "auth.studygridprep.online",
   projectId:         "untitled-world-2e645",
   storageBucket:     "untitled-world-2e645.firebasestorage.app",
   messagingSenderId: "990115586087",
