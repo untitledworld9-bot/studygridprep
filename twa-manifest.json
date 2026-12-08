@@ -59,6 +59,7 @@
   },
   "additionalTrustedOrigins": [
     "https://www.studygridprep.online",
+    "https://auth.studygridprep.online",
     "https://untitled-world-2e645.firebaseapp.com",
     "https://untitled-world-2e645.web.app"
   ]
