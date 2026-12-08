@@ -4,7 +4,7 @@ importScripts("https://www.gstatic.com/firebasejs/10.7.1/firebase-messaging-comp
 
 firebase.initializeApp({
   apiKey:            "AIzaSyB_13GJOiLQwxsirfJ7T_4WinaxVmSp7fs",
-  authDomain:        "untitled-world-2e645.firebaseapp.com",
+  authDomain:        "auth.studygridprep.online",
   projectId:         "untitled-world-2e645",
   messagingSenderId: "990115586087",
   appId:             "1:990115586087:web:963f68bd59dec5ef0c6e02"
